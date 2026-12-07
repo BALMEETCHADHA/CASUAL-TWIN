@@ -1,0 +1,9 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "Dashboard (Streamlit)", "type": "debugpy", "request": "launch", "module": "streamlit",
+      "args": ["run", "app.py"], "justMyCode": true },
+    { "name": "Demo: AI4I", "type": "debugpy", "request": "launch", "program": "run_demo.py", "args": ["--data", "ai4i"] },
+    { "name": "Demo: Plant", "type": "debugpy", "request": "launch", "program": "run_demo.py", "args": ["--data", "plant"] }
+  ]
+}
