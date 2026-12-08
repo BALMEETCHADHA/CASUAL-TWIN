@@ -2,10 +2,12 @@
 
 A **Causal Digital Twin**. It ingests sensor and event data, discovers the cause-and-effect structure of a system, separates correlation from intervention-based causality, simulates what-if changes, and recommends the **smallest intervention** that brings failure risk under a target, with confidence and explanation.
 
-**Live demo:** https://casual-twin.onrender.com
+**Live demo (Streamlit):** https://casual-twin.streamlit.app
+**Live demo (Render, backup):** https://casual-twin.onrender.com
 **Source:** https://github.com/BALMEETCHADHA/CASUAL-TWIN
 
 > The free Render instance sleeps when idle. The first visit can take about a minute to wake up, and the first analysis another 30-60 seconds.
+> The Streamlit app may also sleep after a few days without visitors. If it shows a "get this app back up" button, click it and wait about a minute.
 
 ---
 
